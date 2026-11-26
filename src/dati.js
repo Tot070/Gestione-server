@@ -1,0 +1,86 @@
+export const sistema = {
+  nome: "Pannello Monitoraggio Infrastruttura",
+  regione: "eu-south-1 (Milano)",
+  ultimoAggiornamento: "26/11/2026 09:05",
+  statoGenerale: "Operativo con avvisi",
+};
+
+export const servers = [
+  {
+    id: "srv-01",
+    nome: "Web Frontend 01",
+    ruolo: "Web Server",
+    ip: "10.0.1.10",
+    online: true,
+    cpu: 42,
+    ram: 61,
+    disco: 54,
+    latenza: 18,
+    costoOra: 0.45,
+    servizi: ["Nginx", "Node.js", "SSL"],
+    manutenzione: null,
+  },
+  {
+    id: "srv-02",
+    nome: "API Gateway",
+    ruolo: "Backend API",
+    ip: "10.0.1.22",
+    online: true,
+    cpu: 84,
+    ram: 78,
+    disco: 49,
+    latenza: 31,
+    costoOra: 0.85,
+    servizi: ["Docker", "Express", "Redis"],
+    manutenzione: {
+      data: "30/11/2026 02:00",
+      motivo: "Aggiornamento kernel",
+    },
+  },
+  {
+    id: "srv-03",
+    nome: "Database Primario",
+    ruolo: "PostgreSQL",
+    ip: "10.0.2.5",
+    online: true,
+    cpu: 67,
+    ram: 88,
+    disco: 73,
+    latenza: 12,
+    costoOra: 1.4,
+    servizi: ["PostgreSQL 16", "PgBouncer"],
+    manutenzione: null,
+  },
+  {
+    id: "srv-04",
+    nome: "Worker Batch 01",
+    ruolo: "Elaborazione Code",
+    ip: "10.0.3.14",
+    online: false,
+    cpu: null,
+    ram: null,
+    disco: 62,
+    latenza: null,
+    costoOra: 0.3,
+    servizi: ["Python", "Celery"],
+    manutenzione: {
+      data: "26/11/2026 09:00",
+      motivo: "Sostituzione disco NVMe",
+    },
+  },
+];
+
+export const avvisi = [
+  {
+    id: "avv-1",
+    serverId: "srv-02",
+    livello: "attenzione",
+    messaggio: "Carico CPU superiore all'80% negli ultimi 15 minuti.",
+  },
+  {
+    id: "avv-2",
+    serverId: "srv-04",
+    livello: "critico",
+    messaggio: "Nodo non raggiungibile: manutenzione hardware in corso.",
+  },
+];

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pannello Server</title>
+  </head>
+  <body>
+    <div class="container">
+      <header id="intestazione" class="intestazione"></header>
+      <section id="riepilogo" class="riepilogo"></section>
+      <section id="evidenza" class="evidenza"></section>
+
+      <section class="sezione-griglia">
+        <div class="barra-controlli">
+          <h2 id="titolo-griglia">Elenco Server</h2>
+          <form id="form-filtro" class="form-filtro">
+            <input
+              type="text"
+              id="campo-ricerca"
+              placeholder="Cerca server per nome o ruolo..."
+            />
+            <label class="check-online">
+              <input type="checkbox" id="filtro-online" />
+              Solo online
+            </label>
+          </form>
+        </div>
+        <div id="griglia-server" class="griglia-server"></div>
+      </section>
+
+      <section class="sezione-avvisi">
+        <h2 id="titolo-avvisi">Avvisi di Sistema</h2>
+        <ul id="lista-avvisi" class="lista-avvisi"></ul>
+      </section>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

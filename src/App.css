@@ -1,0 +1,267 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.intestazione {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: #1e293b;
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #334155;
+}
+
+.intestazione h1 {
+  font-size: 1.5rem;
+  color: #f8fafc;
+}
+
+.sottotitolo {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.stato-generale {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #0f172a;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  border: 1px solid #334155;
+}
+
+.pallino {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.riepilogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.kpi {
+  background: #1e293b;
+  padding: 1.2rem;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.kpi-label {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.kpi-valore {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.evidenza {
+  background: #1e293b;
+  border-left: 4px solid #f59e0b;
+  padding: 1.1rem 1.4rem;
+  border-radius: 10px;
+}
+
+.evidenza h2 {
+  font-size: 1rem;
+  color: #fbbf24;
+  margin-bottom: 0.4rem;
+}
+
+.evidenza-contenuto {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.evidenza-metriche {
+  display: flex;
+  gap: 1rem;
+}
+
+.sezione-griglia h2,
+.sezione-avvisi h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.85rem;
+}
+
+.griglia-server {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1rem;
+}
+
+.scheda {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.scheda-offline {
+  opacity: 0.75;
+  border-color: #7f1d1d;
+}
+
+.scheda-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.ruolo {
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
+
+.badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.badge-online {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+}
+
+.badge-offline {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+}
+
+.metriche {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  background: #0f172a;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.metrica {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+}
+
+.metrica span {
+  color: #94a3b8;
+}
+
+.servizi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag-servizio {
+  font-size: 0.75rem;
+  background: #334155;
+  color: #e2e8f0;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+}
+
+.manutenzione {
+  font-size: 0.82rem;
+  background: rgba(56, 189, 248, 0.12);
+  color: #7dd3fc;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+}
+
+.avviso-box {
+  font-size: 0.82rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+}
+
+.avviso-critico,
+.avviso-critical {
+  background: rgba(239, 68, 68, 0.16);
+  color: #fca5a5;
+}
+
+.avviso-attenzione,
+.avviso-warning {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fcd34d;
+}
+
+.avviso-info {
+  background: rgba(59, 130, 246, 0.16);
+  color: #93c5fd;
+}
+
+.scheda-footer {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  border-top: 1px solid #334155;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  text-align: right;
+}
+
+.lista-avvisi {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.item-avviso {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+}
+
+.avviso-badge {
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.25);
+}
